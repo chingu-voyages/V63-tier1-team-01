@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EventPulse | Results &amp; AI Analytics</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/results.css">
+</head>
+<body>
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="aurora-band aurora-band--one"></div>
+    <div class="aurora-band aurora-band--two"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html">EventPulse</a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="event.html">Event &amp; Check-in</a></li>
+          <li><a class="nav-link" href="results.html" aria-current="page">Results</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container results-main">
+    <section class="results-header">
+      <div class="results-title-group">
+        <h1>Global Tech Summit 2026 - Results</h1>
+        <p class="event-meta">2026-11-20 at 10:00 AM &middot; Hall B, Convention Center</p>
+      </div>
+
+      <button type="button" class="btn btn-primary refresh-btn" id="refresh-ai-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9L12 3z" />
+          <path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z" />
+        </svg>
+        <span>Refresh Gemini AI</span>
+      </button>
+    </section>
+
+    <section class="kpi-grid" aria-label="Key event metrics">
+      <article class="glass-card kpi-card">
+        <h2 class="kpi-label">Expected Attendance</h2>
+        <p class="kpi-value">100</p>
+        <p class="kpi-note">Organizer Target Goal</p>
+      </article>
+
+      <article class="glass-card kpi-card">
+        <h2 class="kpi-label">Total Registered</h2>
+        <p class="kpi-value">85</p>
+        <p class="kpi-note">85% of Expected Target</p>
+      </article>
+
+      <article class="glass-card kpi-card">
+        <h2 class="kpi-label">Actual Checked-In</h2>
+        <p class="kpi-value kpi-value--accent">72</p>
+        <p class="kpi-note kpi-note--accent">84.7% Turnout Rate</p>
+      </article>
+
+      <article class="glass-card kpi-card">
+        <h2 class="kpi-label">Estimated Revenue</h2>
+        <p class="kpi-value kpi-value--accent">$3,600</p>
+        <p class="kpi-note">Based on $50 / ticket</p>
+      </article>
+    </section>
+
+    <section class="glass-card progress-card" aria-labelledby="progress-heading">
+      <div class="progress-top">
+        <label id="progress-heading" class="progress-title" for="attendance-progress">
+          Actual Check-ins vs. Expected Attendance Target
+        </label>
+        <span class="progress-summary">72 / 100 Checked In (72% Goal Achieved)</span>
+      </div>
+
+      <progress id="attendance-progress" class="attendance-progress" max="100" value="72"></progress>
+    </section>
+
+    <section class="glass-card ai-report-card" aria-labelledby="ai-report-heading">
+      <div class="ai-report-header">
+        <h2 id="ai-report-heading" class="ai-report-title">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3l1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9L12 3z" />
+            <path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z" />
+          </svg>
+          <span>Gemini 1.5 Flash - Post-Event AI Analysis Report</span>
+        </h2>
+        <span class="ai-badge">Gemini AI Synced</span>
+      </div>
+
+      <div class="ai-grid">
+        <article class="ai-card">
+          <h3>1. Summary &amp; Target Comparison</h3>
+          <p>
+            Achieved 72 actual check-ins against an expected target of 100 (72% capacity) and
+            85 registrations (84.7% show-up rate).
+          </p>
+        </article>
+
+        <article class="ai-card">
+          <h3>2. Size &amp; Demographics</h3>
+          <p>
+            Mid-sized technical summit. Attendee roles show 55% Software Engineers, 25% Product
+            Managers, and 20% Data Analysts.
+          </p>
+        </article>
+
+        <article class="ai-card">
+          <h3>3. Revenue &amp; Recommendations</h3>
+          <p>
+            Realized revenue reached $3,600 ($650 lost to 13 registered no-shows). Sending a 24h
+            SMS reminder can lift turnout ~12%.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-link" href="https://github.com/chingu-voyages/V63-tier1-team-01" target="_blank" rel="noopener noreferrer">
+        <svg class="github-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12Z"/>
+        </svg>
+        <span>View on GitHub</span>
+      </a>
+    </div>
+  </footer>
+</body>
+</html>
