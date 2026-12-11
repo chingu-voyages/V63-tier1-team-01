@@ -1,0 +1,198 @@
+body{
+    font-size: .9rem;
+}
+
+.container-forms{
+margin-block: 5rem;
+display: flex;
+gap: 1rem;
+justify-content: space-between;
+
+}
+
+
+
+
+.check{
+    color: var(--accent);
+    display: flex;
+    background-color: rgb(15, 62, 77);
+    padding: .5rem 1rem;
+}
+
+.info-form{
+    margin-top: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.first-form{
+     background-color: var(--bg-card);
+    display: grid;
+    gap: 1rem;
+    padding:  1rem;
+}
+
+.header-form{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.btn-grey{
+    background-color: var(--border-glass);
+    padding: .5rem 2rem 1rem;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-grey:hover{
+    background-color: var(--bg-card-hover);
+}
+.divide{
+   display: flex;
+   width: 100%;
+   gap: 1rem;
+  
+}
+
+.divide input{
+    flex: 1;
+}
+
+.btn{
+    background-color: var(--accent);
+    border-radius: 0;
+    color: black;
+    cursor: pointer;
+   
+}
+
+.btn:hover{
+    background-color: var(--accent-hover);
+}
+
+.field{
+    width: 100%;
+    display: grid;
+    align-items: center;
+}
+
+
+
+input, textarea{
+    background-color: var(--border-glass);
+    padding: 1rem;
+    border: none;
+    border-top: 1px solid;
+    
+}
+.btn-save{
+    padding: 0;
+    margin-top: 5rem;
+}
+
+.full-filed{
+    display: grid;
+}
+.second-form{
+     background-color: var(--bg-card);
+    display: grid;
+    align-items: center;
+    gap: 2rem;
+    padding-inline: 1rem;
+    padding-top: 1rem;
+    padding-bottom: 3rem;
+}
+.flex-fild{
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
+   align-items: center;
+   gap: 3rem;
+   background-color: var(--bg-card);
+   padding: 1rem 1rem 2rem;
+   border-bottom: 1px solid white ;
+    
+}
+ 
+
+.flex-fild-divide{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.second-form  input{
+    border: none;
+}
+
+
+.secure{
+    background-color: rgb(24, 52, 42);
+    padding: .5rem 1rem;
+    text-align: center;
+}
+
+
+.text-check{
+    color: var(--accent);
+}
+
+
+@media (max-width: 768px) {
+  
+      .navbar {
+        flex-direction: column;
+        gap: 12px;
+        padding-block: 14px;
+      }
+    
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+      }
+  .container-forms{
+    padding-inline: 16px;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+  }
+.info-form{
+    display: grid;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.header-form{
+    display: grid;
+    text-align: center;
+    gap: .2rem;
+    justify-content: center;
+}
+
+.divide{
+    display: grid;
+}
+.flex-fild{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.flex-fild-divide{
+    display: flex;
+    gap: 1rem;
+    text-align: center;
+}
+
+.btn-save{
+    padding: 1rem;
+}
+  .footer-inner {
+    flex-wrap: wrap;
+    text-align: center;
+  }
+}

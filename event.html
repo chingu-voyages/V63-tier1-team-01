@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/event.css">
+    <script src="https://kit.fontawesome.com/YOUR_KIT_CODE.js" crossorigin="anonymous"></script>
+
+    <title>Event&Checking</title>
+</head>
+<body>
+    <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html">EventPulse</a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html" >Home</a></li>
+          <li><a class="nav-link" href="event.html" aria-current="page">Event &amp; Check-in</a></li>
+          <li><a class="nav-link" href="results.html">Results</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+    <main>
+        <section class="container">
+
+
+            <div class="info-form">
+                <h2>Event Setup & Live Check-in</h2>
+                <div class="check"> ✓  LocalStorage Synced
+                </div>
+            </div>
+
+            <div class="container-forms">
+                <form class="first-form" action="">
+                    <div class="header-form">
+                        <h3>Event Details</h3>
+                        <div class="btn-grey">Create/Edit</div>
+                    </div>
+                    <div class="full-filed">
+
+                        <label for="event-name">Event Name*</label>
+                        <input name="event-name" id="event-name" type="text" placeholder="Global Tech Innovators Summit 2026">
+                        
+                    </div>
+                    <div class="divide">
+                        <div class="field">
+                            <label for="event-date">Event Date*</label>
+                            <input type="text" name="event-date" id="event-date" placeholder="2026-11-20">
+                        </div>
+                        <div class="field">
+                            <label for="event-time">Event Time*</label>
+                            <input type="text" name="event-time" id="event-time" placeholder="10:00 AM">
+                        
+
+                        </div>
+                    
+                    </div>
+                    <div class="divide"> 
+                        <div class="field">
+
+                            <label for="location">Location*</label>
+                            <input type="text" name="location" id="location" placeholder="Hall B, Convention Center">
+                        </div>
+                        <div class="field">
+                            <label for="attendance">Expected Attendance*</label>
+                            <input type="text" name="attendance" id="attendance" placeholder="100 attendees ($50/ticket)">
+                        
+
+                        </div>
+                    </div>
+                    <div class="full-filed">
+                        <label for="description">Event Description*</label>
+                        <textarea name="description" id="description" placeholder="Annual summit uniting engineers, product leads, and Al builders for keynotes, workshops, and live demos."></textarea>
+                        
+
+                    </div>
+                  
+                        <button class="btn btn-save"> Save / Update Event Details </button>
+
+                    
+                </form>
+
+                <form class="second-form" action="">
+                    <div class="header-form">
+                        <h3>Attendee List & Live Check-in</h3>
+                        <div class="check">checked In: 72 / 85 (Target: 100)</div>
+                    </div>
+                    <div class="divide">
+                        <input type="text" placeholder="Full Name (e.g, Sara Ali)">
+                        <input type="text" placeholder="Role (e.g., Engineer)">
+                        <button class="btn">+ Add</button>
+                    </div>
+                    <input type="text" placeholder="🔍 Search by Attendee Name or Registration ID (e.g., REG-1001)...">
+                    <div class="flex-fild">
+                        <p> ✓ REG-1001 * Abdullah Al-Mohammmad UI/UX & Product Lead
+                        </p>
+
+                        <div class="flex-fild-divide">
+                            <span> Edit</span>
+                            <p class="text-check">cheacked in</p>
+                            <button  class="btn-grey"> ↩ Undo</button>
+
+                        </div>
+                        
+                    </div>
+                    <div class="flex-fild">
+                        <p> ✓  REG-1002  •  Layla Al-Harbi Frontend Developer
+                        </p>
+
+                        <div class="flex-fild-divide">
+                            <span> Edit</span>
+                            <p class="text-check">cheacked in</p>
+                            <button class="btn-grey"> ↩ Undo</button>
+
+                        </div>
+
+                    </div>
+                    <div class="flex-fild">
+                        <p> ✓  REG-1003  •  Layla Al-Harbi Frontend Developer
+                        </p>
+
+                        <div class="flex-fild-divide">
+                            <span> Edit</span>
+                            <butto class="btn"> Check in Attendee</button>
+
+                        </div>
+
+                    </div>
+                    <div class="secure">🛡️ Duplicate-free check-in lock active  •  Instant 1-tap Undo enabled</div>
+                </form>
+            </div>
+        </section>
+    </main>
+<footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-link" href="https://github.com/chingu-voyages/V63-tier1-team-01" target="_blank" rel="noopener noreferrer">
+        <svg class="github-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12Z"/>
+        </svg>
+        <span>View on GitHub</span>
+      </a>
+    </div>
+  </footer>
+</body>
+</html>
