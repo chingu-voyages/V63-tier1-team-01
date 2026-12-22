@@ -4,7 +4,7 @@ EventPulse is a web app for running an event from the front door. An organizer s
 
 It is the Tier 1 project of Team 01 in [Chingu](https://www.chingu.io/) Voyage 63, built with plain HTML, CSS and JavaScript.
 
-- **Live site:** not published yet. Once GitHub Pages is turned on for this repo, it should be at `https://chingu-voyages.github.io/V63-tier1-team-01/`.
+- **Live site:** <https://chingu-voyages.github.io/V63-tier1-team-01/>. The Event & Check-in page is not on it yet (see the table below).
 - **Design:** [EventPulse screens on Canva](https://www.canva.com/design/DAHatLBxbvY/s1I-h1a5ImKS4gwUxoH7vw/edit)
 
 ## MVP features
